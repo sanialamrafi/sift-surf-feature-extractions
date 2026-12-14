@@ -173,6 +173,5 @@ for item in refs:
     p=doc.add_paragraph(item); p.paragraph_format.left_indent=Cm(.35); p.paragraph_format.first_line_indent=Cm(-.35); p.paragraph_format.space_after=Pt(2.5); p.paragraph_format.keep_together=True
     for r in p.runs: r.font.size=Pt(7.8)
 
-out=ROOT/'SIFT_SURF_Feature_Extractions_Rafi_Alam.docx'
 doc.save(out)
 print(out)
