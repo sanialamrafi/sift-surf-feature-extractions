@@ -84,7 +84,7 @@ sec.header.paragraphs[0].clear(); add_page_field(sec.footer.paragraphs[0])
 p=doc.add_paragraph(style='Title'); p.add_run('Comparing SIFT and SURF Feature Points')
 p=doc.add_paragraph(style='Subtitle'); p.add_run('Equal-size matching, detector repeatability and two real scenes')
 p=doc.add_paragraph(); p.paragraph_format.space_after=Pt(8)
-for label,value in [('Student','RAFI MD SANI ALAM (拉夫)'),('ID','2023145027W'),('Course','Vision Measurement and Control for Robots'),('Lab','Assignment 3'),('Date','19 November 2026')]:
+for label,value in [('Student','RAFI MD SANI ALAM (拉夫)'),('ID','2023145027W'),('Course','Vision Measurement and Control for Robots'),('Project','SIFT/SURF Feature Extractions'),('Date','19 November 2026')]:
     rr=p.add_run(f'{label}: {value}     '); rr.font.size=Pt(9); rr.bold=label in ('Student','ID')
 heading(doc,'Main finding')
 para(doc,'This report compares SIFT, Mahotas SURF, AKAZE, and ORB on two photographs. Detection counts are reported separately; descriptor matching uses an equal-sized pool for every method within each image pair. Independent rotation and scale sweeps show that Mahotas SURF is strong at the identity setting but loses precision as either transform grows. These results describe the tested implementations and images.')
@@ -158,7 +158,7 @@ image(doc,'ratio_sweep.png',16.0)
 heading(doc,'7. Conclusion and limits')
 para(doc,'The experiment shows why a detector count alone cannot measure feature quality. Equal-sized descriptor pools, one-to-one repeatability, chance controls, and independent transformations provide separate views of detection and matching. Mahotas SURF succeeds at identity but degrades under rotation and scale in this setup; OpenCV SIFT, AKAZE, and ORB provide useful comparison baselines. The findings apply to these two images and tested settings.')
 heading(doc,'Reproducibility')
-para(doc,'The bundle includes both approved photographs, scripts, dependency versions, full detections, equal-pool match results, repeatability and chance measurements, parameter and ratio sweeps, and figure files. In PowerShell run `python -m pip install -r requirements.txt`, `python lab3_fixes.py`, then `python build_report.py`. A fixed random seed is used for generated noise and warps.')
+para(doc,'The bundle includes both approved photographs, scripts, dependency versions, full detections, equal-pool match results, repeatability and chance measurements, parameter and ratio sweeps, and figure files. In PowerShell run `python -m pip install -r requirements.txt`, `python sift_surf_feature_extractions.py`, then `python build_report.py`. A fixed random seed is used for generated noise and warps.')
 para(doc,f"Environment: Python {summary['python_version']}, OpenCV {summary['opencv_version']}, Mahotas {summary['mahotas_version']}. Extraction time is the median of seven runs after one warm-up. Results are specific to this environment and settings.")
 heading(doc,'References')
 refs=[
@@ -173,6 +173,6 @@ for item in refs:
     p=doc.add_paragraph(item); p.paragraph_format.left_indent=Cm(.35); p.paragraph_format.first_line_indent=Cm(-.35); p.paragraph_format.space_after=Pt(2.5); p.paragraph_format.keep_together=True
     for r in p.runs: r.font.size=Pt(7.8)
 
-out=ROOT/'Lab3_Feature_Point_Extraction_Rafi_Alam.docx'
+out=ROOT/'SIFT_SURF_Feature_Extractions_Rafi_Alam.docx'
 doc.save(out)
 print(out)
