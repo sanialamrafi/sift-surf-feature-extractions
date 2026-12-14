@@ -1,14 +1,12 @@
-# Lab 3: Feature Point Extraction
+# Feature Point Extraction: SIFT, SURF, AKAZE, and ORB
 
-A computer vision experiment comparing SIFT, Mahotas SURF, AKAZE, and ORB feature detection and matching across rotation, scale, perspective, and image noise.
+This project compares four feature detectors and descriptors on image rotation, scale, perspective, and Gaussian noise. It reports equal-pool matching precision, repeatability above chance, timings, and parameter sweeps.
 
-## Contents
-- Editable DOCX report and PDF report
-- Experiment and report-generation Python scripts
-- Approved cat and museum scene images used in the experiment
-- Reproducibility requirements
-- Raw result tables and summary JSON
-- Keypoint, correspondence, comparison, and parameter-sweep figures
+## Project contents
+- Python experiment and report-generation code
+- Dependency list
+- CSV/JSON measurements in `results/`
+- Figures generated from the experiment in `results/`
 
 ## Run
 ```powershell
@@ -17,8 +15,4 @@ python lab3_fixes.py
 python build_report.py
 ```
 
-The sweep results isolate rotation, scale, Gaussian noise, and perspective strength. Descriptor comparisons use equal-sized feature pools. Repeatability reports observed and random-shift chance estimates.
-
-SURF is provided by Mahotas because this OpenCV build does not expose the non-free `xfeatures2d.SURF` implementation. Results and timing should be interpreted as implementation-specific.
-
-See [the report](Lab3_Feature_Point_Extraction_Rafi_Alam.pdf) and [experiment summary](results/experiment_summary.json).
+SURF uses Mahotas because the installed OpenCV build does not provide its non-free SURF operator. See the experiment summary and results for implementation details.
