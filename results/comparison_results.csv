@@ -1,0 +1,33 @@
+scene,view,view_key,kind,value,method,raw_points,unique_points,equal_pool,accepted_matches,rejected_matches,correct_matches,precision_pct,ransac_inliers,median_ms
+Cat,Original,original,original,,SIFT,5676,4667,,,,,,,206.247
+Cat,Original,original,original,,SURF,1146,1120,,,,,,,538.166
+Cat,Original,original,original,,AKAZE,1154,1123,,,,,,,108.574
+Cat,Original,original,original,,ORB,6000,5086,,,,,,,25.322
+Cat,Rotation + scale,rotation_scale,rotation_scale,,SIFT,4648,3839,1000,594,406,575,96.8,575,
+Cat,Rotation + scale,rotation_scale,rotation_scale,,SURF,1100,1082,1000,159,841,66,41.51,66,
+Cat,Rotation + scale,rotation_scale,rotation_scale,,AKAZE,1144,1109,1000,473,527,448,94.71,418,
+Cat,Rotation + scale,rotation_scale,rotation_scale,,ORB,6000,5075,1000,457,543,447,97.81,419,
+Cat,Perspective warp,perspective,perspective,,SIFT,4919,4065,1000,672,328,653,97.17,653,
+Cat,Perspective warp,perspective,perspective,,SURF,1190,1177,1000,370,630,261,70.54,256,
+Cat,Perspective warp,perspective,perspective,,AKAZE,1280,1238,1000,538,462,513,95.35,490,
+Cat,Perspective warp,perspective,perspective,,ORB,6000,5109,1000,491,509,472,96.13,391,
+Cat,Gaussian noise,noise,noise,,SIFT,6546,5460,1000,415,585,391,94.22,364,
+Cat,Gaussian noise,noise,noise,,SURF,1914,1874,1000,366,634,289,78.96,292,
+Cat,Gaussian noise,noise,noise,,AKAZE,1264,1220,1000,800,200,775,96.88,775,
+Cat,Gaussian noise,noise,noise,,ORB,6000,5181,1000,618,382,608,98.38,589,
+Museum,Original,original,original,,SIFT,1940,1680,,,,,,,133.6
+Museum,Original,original,original,,SURF,1270,1251,,,,,,,492.951
+Museum,Original,original,original,,AKAZE,1680,1637,,,,,,,100.373
+Museum,Original,original,original,,ORB,6000,5019,,,,,,,19.862
+Museum,Rotation + scale,rotation_scale,rotation_scale,,SIFT,1663,1426,1000,567,433,544,95.94,544,
+Museum,Rotation + scale,rotation_scale,rotation_scale,,SURF,2311,2264,1000,140,860,57,40.71,54,
+Museum,Rotation + scale,rotation_scale,rotation_scale,,AKAZE,1669,1637,1000,516,484,486,94.19,434,
+Museum,Rotation + scale,rotation_scale,rotation_scale,,ORB,6000,5086,1000,565,435,547,96.81,504,
+Museum,Perspective warp,perspective,perspective,,SIFT,1737,1494,1000,630,370,597,94.76,597,
+Museum,Perspective warp,perspective,perspective,,SURF,1220,1207,1000,349,651,266,76.22,260,
+Museum,Perspective warp,perspective,perspective,,AKAZE,1586,1554,1000,632,368,607,96.04,599,
+Museum,Perspective warp,perspective,perspective,,ORB,6000,4989,1000,570,430,558,97.89,481,
+Museum,Gaussian noise,noise,noise,,SIFT,3646,3206,1000,344,656,309,89.83,309,
+Museum,Gaussian noise,noise,noise,,SURF,1974,1951,1000,366,634,300,81.97,299,
+Museum,Gaussian noise,noise,noise,,AKAZE,1822,1778,1000,859,141,845,98.37,764,
+Museum,Gaussian noise,noise,noise,,ORB,6000,5029,1000,705,295,697,98.87,650,
