@@ -12,7 +12,7 @@ This project compares four feature detectors and descriptors on image rotation, 
 ```powershell
 python -m pip install -r requirements.txt
 python sift_surf_feature_extractions.py
-python build_report.py
+python generate_feature_extraction_report.py
 ```
 
 SURF uses Mahotas because the installed OpenCV build does not provide its non-free SURF operator. See the experiment summary and results for implementation details.
