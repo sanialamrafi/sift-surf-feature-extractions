@@ -1,4 +1,4 @@
-# Feature Point Extraction: SIFT, SURF, AKAZE, and ORB
+# SIFT/SURF Feature Extractions
 
 This project compares four feature detectors and descriptors on image rotation, scale, perspective, and Gaussian noise. It reports equal-pool matching precision, repeatability above chance, timings, and parameter sweeps.
 
@@ -11,7 +11,7 @@ This project compares four feature detectors and descriptors on image rotation, 
 ## Run
 ```powershell
 python -m pip install -r requirements.txt
-python lab3_fixes.py
+python sift_surf_feature_extractions.py
 python build_report.py
 ```
 
